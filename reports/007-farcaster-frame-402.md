@@ -2,50 +2,50 @@
 
 - **Project ID**: `proj-farcaster-frame-402`
 - **Category**: SocialFi / Mini-Apps
-- **First Seen / Updated**: 2026-11-17 (2026-W47)
-- **Weekly Score**: **84 / 100** (Rank #7)
+- **First Seen / Updated**: 2026-11-25 (2026-W48)
+- **Weekly Score**: **85 / 100** (Rank #7)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Combines Farcaster Frames v2 with HTTP 402 payment headers for seamless, one-click stablecoin microtransactions directly inside social feeds.
+A framework bridging Farcaster Frames v2 with HTTP 402 micro-transactions for frictionless, in-feed programmatic commerce.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Built on top of @farcaster/frame-sdk with specialized x402 Frame middleware and ready-to-fork Next.js boilerplates.
+- **Summary**: Optimized Wagmi/Viem UI components and headless frames built for sub-second in-feed payments.
 - **Hard Metrics**:
-  - GitHub Stars: `980`
-  - GitHub Forks: `185`
-  - Commits (30d): `52`
-  - Active Contributors: `16`
+  - GitHub Stars: `1480`
+  - GitHub Forks: `305`
+  - Commits (30d): `55`
+  - Active Contributors: `41`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Logged 420,000 paid frame interactions across Optimism and Base with ~12,500 daily transacting social accounts.
+- **Summary**: Rapid social adoption driven by in-feed tipping, AI interactions, and zero-redirect NFT dynamic mints.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `92000` txs
-  - 7d Active Addresses: `12500`
-  - 7d USD Volume: `$140000.0`
-  - Avg Gas Fee: `$0.0002`
+  - 7d Transaction Volume: `560000` txs
+  - 7d Active Addresses: `92000`
+  - 7d USD Volume: `$1220000.0`
+  - Avg Gas Fee: `$0.0003`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Implements automated protocol fee splitting (e.g. 95% creator / 5% frame operator and protocol liquidity pool).
+Micro-transaction protocol routing fee shared between social developers and core protocol liquidity pools.
 
 ### Key Value-Capturing Entities:
-1. Content creators
-1. Frame host operators
-1. Protocol fee pool
+1. Frame Developers
+1. Protocol Liquidity Pools
+1. Social Creators
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Deploy interactive monetized mini-apps or tipping tools into Warpcast feeds.
+Launch interactive, monetized frames into Farcaster social feeds without redirection.
 
 ### Action Pathways:
-1. Clone the official Frame 402 Next.js starter repo
-1. Launch a paid content unlock or social micro-game directly into Warpcast
+1. Launch monetized viral tools or paywalled media drops directly into Warpcast feeds.
+1. Deploy interactive commerce frames with zero redirect friction.

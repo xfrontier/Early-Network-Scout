@@ -2,49 +2,50 @@
 
 - **Project ID**: `proj-usdc-micro-router`
 - **Category**: DeFi / Liquidity Routing
-- **First Seen / Updated**: 2026-11-17 (2026-W47)
+- **First Seen / Updated**: 2026-11-25 (2026-W48)
 - **Weekly Score**: **91 / 100** (Rank #3)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Intent-driven transaction router designed to batch, net, and settle sub-cent USDC transfers across EVMs with minimal gas overhead.
+A state-channel aggregator and payment routing protocol optimized specifically for high-frequency, sub-cent USDC payments.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Open-source smart contracts and client TypeScript SDK implementing audited ERC-2612 gasless permits and netting channels.
+- **Summary**: Audited state-channel settlement contracts and batch-rollup signers supporting high-throughput compression.
 - **Hard Metrics**:
-  - GitHub Stars: `890`
-  - GitHub Forks: `140`
-  - Commits (30d): `64`
-  - Active Contributors: `18`
+  - GitHub Stars: `1320`
+  - GitHub Forks: `210`
+  - Commits (30d): `45`
+  - Active Contributors: `29`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Routes $1.4M in daily micro-transfers with 40% gas reduction compared to traditional ERC-20 transfers via off-chain netting.
+- **Summary**: High-efficiency batch settlements aggregating tens of thousands of off-chain transactions to cut gas consumption.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `840000` txs
-  - 7d Active Addresses: `28000`
-  - 7d USD Volume: `$9800000.0`
-  - Avg Gas Fee: `$0.0001`
+  - 7d Transaction Volume: `120000` txs
+  - 7d Active Addresses: `18500`
+  - 7d USD Volume: `$13100000.0`
+  - Avg Gas Fee: `$0.0002`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Monetizes through a 0.01% fee on micro-batch settlement runs alongside interest spread from settlement buffer windows.
+Routing fees collected on settled batch volumes combined with yields for liquidity channel rebalancers.
 
 ### Key Value-Capturing Entities:
-1. Netting relayer operators
-1. Liquidity pool providers
+1. Channel Liquidity Providers
+1. Routing Node Operators
+1. Micro Router Protocol
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Reduce outbound payment overhead in agent pipelines by integrating netting queues.
+Provide liquidity for channel rebalancing or embed the routing mechanism into high-frequency streaming applications.
 
 ### Action Pathways:
-1. Integrate router smart contracts into agent settlement pipelines
-1. Batch sub-cent agent fees before committing final settlements to L2
+1. Supply USDC to router rebalancing pools to capture programmatic routing yields.
+1. Implement the router as the payment engine behind streaming APIs and real-time bandwidth metering.

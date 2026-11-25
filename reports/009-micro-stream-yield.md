@@ -2,50 +2,50 @@
 
 - **Project ID**: `proj-micro-stream-yield`
 - **Category**: DeFi / Yield Aggregator
-- **First Seen / Updated**: 2026-11-17 (2026-W47)
-- **Weekly Score**: **81 / 100** (Rank #9)
+- **First Seen / Updated**: 2026-11-25 (2026-W48)
+- **Weekly Score**: **82 / 100** (Rank #9)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Autonomous treasury cash management sweeping idle agent wallet balances into tokenized short-term RWAs (BUIDL, USDY) with just-in-time liquidity unwinding.
+Continuous streaming payment protocol that sweeps idle capital locked in payment escrows directly into decentralized money markets down to the millisecond.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Audited smart contracts and vault adapters deployed on Base and Ethereum mainnet.
+- **Summary**: Formally verified modular streaming vaults integrating directly with decentralized money market adapters like Aave and Morpho.
 - **Hard Metrics**:
-  - GitHub Stars: `750`
-  - GitHub Forks: `95`
+  - GitHub Stars: `1020`
+  - GitHub Forks: `155`
   - Commits (30d): `38`
-  - Active Contributors: `12`
+  - Active Contributors: `24`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: $28M in TVL across agent float reserves earning an average net APY of 4.85% with just-in-time x402 liquidation.
+- **Summary**: Significant TVL locked across thousands of continuous payroll and retainer streams earning non-stop programmatic yield.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `42000` txs
-  - 7d Active Addresses: `3200`
-  - 7d USD Volume: `$3200000.0`
-  - Avg Gas Fee: `$0.0005`
+  - 7d Transaction Volume: `45000` txs
+  - 7d Active Addresses: `6500`
+  - 7d USD Volume: `$41200000.0`
+  - Avg Gas Fee: `$0.0012`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Levies a 10% performance fee on realized yields generated from agent treasury float capital.
+Performance fee levied on generated idle collateral interest diverted to protocol treasury and governance reserves.
 
 ### Key Value-Capturing Entities:
-1. Vault yield depositors
-1. RWA issuers (BUIDL, USDY)
-1. Protocol treasury
+1. Stream Issuers
+1. Stream Recipients
+1. Governance Treasury
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Automate yield generation on idle operating balances in AI agent treasuries.
+Route recurring contractor payouts through yielding escrows or integrate the logic into treasury apps.
 
 ### Action Pathways:
-1. Integrate the vault smart contract adapter into agent wallet treasury systems
-1. Earn auto-compounding RWA yields without losing liquidity required for API micro-payments
+1. Configure recurring payroll and contractor payouts through yielding vaults to offset administrative overhead.
+1. Embed streaming yield logic into multi-sig treasuries and recurring invoice apps.

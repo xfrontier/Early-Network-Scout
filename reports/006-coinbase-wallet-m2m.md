@@ -2,49 +2,50 @@
 
 - **Project ID**: `proj-coinbase-wallet-m2m`
 - **Category**: Wallet / M2M Settlement
-- **First Seen / Updated**: 2026-11-17 (2026-W47)
-- **Weekly Score**: **86 / 100** (Rank #6)
+- **First Seen / Updated**: 2026-11-25 (2026-W48)
+- **Weekly Score**: **87 / 100** (Rank #6)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-TEE-isolated, non-custodial smart wallet infrastructure providing autonomous machines with strict session allowances and automated compliance screening.
+A programmatic machine-to-machine wallet daemon enabling automated services and cloud workers to execute policy-governed on-chain operations.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Open-source agent-wallet-skills library, awal CLI, and MCP plugins supported by Coinbase Developer Platform engineers.
+- **Summary**: Robust Rust and Node.js enclave client modules supporting hardware enclaves, passkeys, and CDP infrastructure.
 - **Hard Metrics**:
-  - GitHub Stars: `2400`
-  - GitHub Forks: `380`
-  - Commits (30d): `115`
-  - Active Contributors: `36`
+  - GitHub Stars: `2180`
+  - GitHub Forks: `430`
+  - Commits (30d): `90`
+  - Active Contributors: `56`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Over 85,000 machine-controlled smart accounts running on Base, Solana, and Polygon with >50M cumulative protected transactions.
+- **Summary**: Heavy automated transaction throughput spanning corporate payroll, autonomous treasury operations, and IoT settlement.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `1900000` txs
-  - 7d Active Addresses: `85000`
-  - 7d USD Volume: `$5800000.0`
-  - Avg Gas Fee: `$0.0003`
+  - 7d Transaction Volume: `980000` txs
+  - 7d Active Addresses: `41000`
+  - 7d USD Volume: `$24200000.0`
+  - Avg Gas Fee: `$0.0004`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-CDP enterprise SLA compliance pipelines, transaction sponsorship margins, and fiat liquidity on-ramp fees.
+Enterprise enclave infrastructure hosting subscriptions and gas sponsorship margins through integrated CDP Paymasters.
 
 ### Key Value-Capturing Entities:
 1. Coinbase Developer Platform
-1. TEE enclave attestation providers
+1. Enterprise Operators
+1. Paymaster Relayers
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Equip autonomous agent instances with sandboxed on-chain operational treasuries.
+Deploy autonomous signing daemons in secure enclaves or audit programmatic spending limit modules.
 
 ### Action Pathways:
-1. Install and run the awal CLI locally via npx awal status
-1. Configure spending caps and session allowances for autonomous agent instances
+1. Deploy daemon signers into secure enclave containers (AWS Nitro/GCP TEE) to automate SaaS payroll, staking, or liquidity balancing.
+1. Review spending limiters and smart account modules for programmatic key management.

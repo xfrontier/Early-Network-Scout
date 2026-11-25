@@ -2,50 +2,50 @@
 
 - **Project ID**: `proj-chainlink-402-oracle`
 - **Category**: Oracle / Data Feeds
-- **First Seen / Updated**: 2026-11-17 (2026-W47)
-- **Weekly Score**: **80 / 100** (Rank #10)
+- **First Seen / Updated**: 2026-11-25 (2026-W48)
+- **Weekly Score**: **82 / 100** (Rank #10)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Extension of Chainlink Runtime Environment enabling smart contracts and AI agents to query and verify oracle feeds and CCIP routes via pay-per-query HTTP 402 calls.
+Specialized decentralized oracle integration leveraging Chainlink Functions and CCIP to bridge off-chain HTTP 402 payment receipts directly to smart contracts.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Maintained within smartcontractkit/chainlink-for-agents and community x402-chainlink SDKs supporting EIP-2612 gasless permits.
+- **Summary**: Production-grade Solidity client contracts and off-chain adapter repositories built for cross-chain proof-of-payment.
 - **Hard Metrics**:
-  - GitHub Stars: `3100`
-  - GitHub Forks: `620`
-  - Commits (30d): `140`
-  - Active Contributors: `48`
+  - GitHub Stars: `1910`
+  - GitHub Forks: `335`
+  - Commits (30d): `62`
+  - Active Contributors: `38`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Secures over 150,000 daily autonomous oracle feed queries integrated into 40+ DeFi risk and arbitrage agents.
+- **Summary**: Consistent weekly oracle attestations securing cross-chain settlement volumes across EVM networks.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `1050000` txs
-  - 7d Active Addresses: `14000`
-  - 7d USD Volume: `$6200000.0`
-  - Avg Gas Fee: `$0.0003`
+  - 7d Transaction Volume: `330000` txs
+  - 7d Active Addresses: `4500`
+  - 7d USD Volume: `$17500000.0`
+  - Avg Gas Fee: `$0.0015`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Creates LINK token sinks through Chainlink Runtime Environment compute and CCIP lane settlements with dynamic surcharges on Data Streams.
+LINK token gas consumption per invocation and operator consensus rewards for verifying cryptographic HTTP headers.
 
 ### Key Value-Capturing Entities:
-1. Chainlink node operators
-1. LINK token staking
-1. CCIP routing lanes
+1. Chainlink Node Operators
+1. Smart Contract Consumers
+1. CCIP Validators
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Equip autonomous DeFi bots with consensus-verified real-world oracle data.
+Trigger automated smart contract workflows from off-chain receipts or run validation adapters.
 
 ### Action Pathways:
-1. Install via npx skills add smartcontractkit/chainlink-for-agents
-1. Query pay-per-call consensus price feeds and dynamic cross-chain message lanes
+1. Import Chainlink402Client.sol to unlock on-chain assets upon receipt of an off-chain API payment confirmation.
+1. Spin up Chainlink Functions adapters focused on high-throughput REST API validation.
