@@ -2,50 +2,49 @@
 
 - **Project ID**: `proj-base-agent-sdk`
 - **Category**: AI Agent Infrastructure
-- **First Seen / Updated**: 2026-11-25 (2026-W48)
+- **First Seen / Updated**: 2026-12-02 (2026-W49)
 - **Weekly Score**: **94 / 100** (Rank #2)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Enterprise-ready, open-source SDK designed to scaffold, deploy, and manage autonomous on-chain agents natively on Base L2.
+An open framework equipping autonomous AI agents with native Smart Wallets, on-chain execution tools, and policy-restricted execution layers.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Extensive developer adoption with active bindings for LangChain, AutoGen, and Claude Agent core runtimes.
+- **Summary**: Extensive integration with LangChain, Vercel AI SDK, and OpenAI Agents SDK provider extensions.
 - **Hard Metrics**:
-  - GitHub Stars: `3950`
-  - GitHub Forks: `630`
-  - Commits (30d): `120`
-  - Active Contributors: `88`
+  - GitHub Stars: `4800`
+  - GitHub Forks: `1100`
+  - Commits (30d): `140`
+  - Active Contributors: `65`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: High agent deployment rate driving substantial autonomous transaction volume across Base ecosystem liquidity pools.
+- **Summary**: Over 120,000 agent smart accounts deployed on Base mainnet interacting with prominent DeFi primitives.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `710000` txs
-  - 7d Active Addresses: `9200`
-  - 7d USD Volume: `$19500000.0`
-  - Avg Gas Fee: `$0.001`
+  - 7d Transaction Volume: `1250000` txs
+  - 7d Active Addresses: `120000`
+  - 7d USD Volume: `$15600000.0`
+  - Avg Gas Fee: `$0.0008`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Sequencer revenue growth via agent activity and developer revenue-sharing on curated agent skill plugins.
+Value captured through Base L2 sequencing margins and CDP liquidity gas sponsorship rebates.
 
 ### Key Value-Capturing Entities:
-1. Base Sequencer
-1. Agent Plugin Developers
-1. Skill Registry
+1. Base L2 sequencer
+1. Coinbase Developer Platform (CDP)
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Deploy autonomous on-chain bots or back vertical agent startups leveraging the framework.
+Install the SDK and configure session keys for bounded autonomous trading.
 
 ### Action Pathways:
-1. Deploy an autonomous treasury manager or arbitrage bot using @base-org/agent-sdk with pre-funded session gas paymasters.
-1. Back vertical agent startups built on top of standardized Base Agent primitives.
+1. Install npm package @coinbase/agentkit
+1. Configure policy-controlled session keys using Viem or CDP smart wallet providers

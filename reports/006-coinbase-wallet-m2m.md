@@ -2,50 +2,50 @@
 
 - **Project ID**: `proj-coinbase-wallet-m2m`
 - **Category**: Wallet / M2M Settlement
-- **First Seen / Updated**: 2026-11-25 (2026-W48)
-- **Weekly Score**: **87 / 100** (Rank #6)
+- **First Seen / Updated**: 2026-12-02 (2026-W49)
+- **Weekly Score**: **85 / 100** (Rank #6)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-A programmatic machine-to-machine wallet daemon enabling automated services and cloud workers to execute policy-governed on-chain operations.
+Machine-to-machine wallet infrastructure featuring keyless scoped delegation, cryptographic session bounds, and gas-sponsored relayers for autonomous multi-agent systems.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Robust Rust and Node.js enclave client modules supporting hardware enclaves, passkeys, and CDP infrastructure.
+- **Summary**: Heavy development on ERC-4337 and ERC-7579 modular account support within the CDP SDK.
 - **Hard Metrics**:
-  - GitHub Stars: `2180`
-  - GitHub Forks: `430`
-  - Commits (30d): `90`
-  - Active Contributors: `56`
+  - GitHub Stars: `3100`
+  - GitHub Forks: `620`
+  - Commits (30d): `95`
+  - Active Contributors: `40`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Heavy automated transaction throughput spanning corporate payroll, autonomous treasury operations, and IoT settlement.
+- **Summary**: More than 89,000 active session keys processing millions of user operations weekly on Base.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `980000` txs
-  - 7d Active Addresses: `41000`
-  - 7d USD Volume: `$24200000.0`
-  - Avg Gas Fee: `$0.0004`
+  - 7d Transaction Volume: `6500000` txs
+  - 7d Active Addresses: `89000`
+  - 7d USD Volume: `$22400000.0`
+  - Avg Gas Fee: `$0.0002`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Enterprise enclave infrastructure hosting subscriptions and gas sponsorship margins through integrated CDP Paymasters.
+Revenue accrued through account abstraction paymaster services and enterprise validation tiers.
 
 ### Key Value-Capturing Entities:
-1. Coinbase Developer Platform
-1. Enterprise Operators
-1. Paymaster Relayers
+1. ERC-4337 paymaster fees
+1. Enterprise security validation tiers
+1. CDP enterprise API routing
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Deploy autonomous signing daemons in secure enclaves or audit programmatic spending limit modules.
+Integrate Coinbase Smart Wallet SDK to grant automated agents time-locked, allowance-capped spending keys.
 
 ### Action Pathways:
-1. Deploy daemon signers into secure enclave containers (AWS Nitro/GCP TEE) to automate SaaS payroll, staking, or liquidity balancing.
-1. Review spending limiters and smart account modules for programmatic key management.
+1. Integrate Coinbase Smart Wallet SDK with ERC-7579 module validation
+1. Grant automated agents time-locked, allowance-capped spending keys

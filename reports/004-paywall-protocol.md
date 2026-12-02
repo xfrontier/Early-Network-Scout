@@ -2,50 +2,49 @@
 
 - **Project ID**: `proj-paywall-protocol`
 - **Category**: Developer Tools / Content Monetization
-- **First Seen / Updated**: 2026-11-25 (2026-W48)
-- **Weekly Score**: **89 / 100** (Rank #4)
+- **First Seen / Updated**: 2026-12-02 (2026-W49)
+- **Weekly Score**: **87 / 100** (Rank #4)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Decentralized, content-agnostic paywall architecture that transforms digital content gating into friction-free, wallet-native micro-unlocks.
+Zero-code, self-hosted middleware converting standard web routes and static sites into cryptographic pay-per-request endpoints via HTTP 402.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Drop-in SDK integrations available for Next.js, Ghost CMS, and WordPress with EAS attestation verification.
+- **Summary**: Fastify, Express, and Next.js 15+ edge adapters for seamless HTTP 402 challenge-response verification.
 - **Hard Metrics**:
-  - GitHub Stars: `1710`
-  - GitHub Forks: `255`
-  - Commits (30d): `60`
-  - Active Contributors: `36`
+  - GitHub Stars: `1150`
+  - GitHub Forks: `140`
+  - Commits (30d): `88`
+  - Active Contributors: `22`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Strong unlock frequency across independent publishing platforms delivering direct creator smart vault inflows.
+- **Summary**: Over 2,400 active gateway domains utilizing 402 JWT headers across compute payloads and context queries.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `345000` txs
-  - 7d Active Addresses: `46000`
-  - 7d USD Volume: `$720000.0`
-  - Avg Gas Fee: `$0.0008`
+  - 7d Transaction Volume: `380000` txs
+  - 7d Active Addresses: `18500`
+  - 7d USD Volume: `$1900000.0`
+  - Avg Gas Fee: `$0.0006`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Protocol take-rate on content unlock fees supporting a buy-and-burn tokenomic model and staking discount tiers.
+Non-custodial invoice gateway fees and enterprise-tier analytics subscriptions.
 
 ### Key Value-Capturing Entities:
-1. Content Creators
-1. Protocol Token Stakers
-1. Publishing Affiliates
+1. Platform gateway fee (0.25% or $0.001/unlock)
+1. Enterprise analytics subscriptions
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Monetize niche content feeds directly with web components or develop affiliate monetization triggers.
+Mount gateway containers onto reverse proxies for instant API endpoint monetization.
 
 ### Action Pathways:
-1. Add <PaywallGate /> Web components to monetize niche research and analytical feeds.
-1. Build attribution and affiliate split contracts into paywall triggers.
+1. Mount @x402/gateway container on Envoy, Nginx, or Cloudflare Workers
+1. Monetize private model context and compute endpoints

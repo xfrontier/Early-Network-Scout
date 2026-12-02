@@ -2,50 +2,49 @@
 
 - **Project ID**: `proj-agentic-data-market`
 - **Category**: AI Data Marketplace
-- **First Seen / Updated**: 2026-11-25 (2026-W48)
-- **Weekly Score**: **88 / 100** (Rank #5)
+- **First Seen / Updated**: 2026-12-02 (2026-W49)
+- **Weekly Score**: **86 / 100** (Rank #5)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-A decentralized peer-to-peer data clearinghouse where AI agents autonomously trade structured datasets and sensor streams with cryptographic validation.
+An open programmatic data exchange where autonomous AI crawlers tokenize, price, and sell real-time scraped context and vector datasets to LLMs.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Active open-source development bridging LlamaIndex, Filecoin/IPFS storage adapters, and automated schema parsers.
+- **Summary**: Scraping pipelines with zero-knowledge verification hooks and MCP server data tool interfaces.
 - **Hard Metrics**:
-  - GitHub Stars: `1980`
-  - GitHub Forks: `325`
-  - Commits (30d): `70`
-  - Active Contributors: `44`
+  - GitHub Stars: `920`
+  - GitHub Forks: `110`
+  - Commits (30d): `54`
+  - Active Contributors: `31`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: High query GMV supported by a growing footprint of staked data verification nodes indexing decentralized data.
+- **Summary**: 680 verified agents and crawlers settling 4.1M daily vector queries directly on-chain.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `21400` txs
-  - 7d Active Addresses: `2950`
-  - 7d USD Volume: `$3350000.0`
-  - Avg Gas Fee: `$0.002`
+  - 7d Transaction Volume: `28700000` txs
+  - 7d Active Addresses: `1250`
+  - 7d USD Volume: `$2400000.0`
+  - Avg Gas Fee: `$0.0004`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Marketplace take-rate on data purchase transactions and slashing penalties applied to failing verification nodes.
+Protocol take-rates on programmatic data queries along with validation staking bonds.
 
 ### Key Value-Capturing Entities:
-1. Autonomous Data Sellers
-1. Data Verification Nodes
-1. Dataset Buyers
+1. Protocol take-rate (1.5%)
+1. Data validity attestation staking bonds
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Monetize private data streams to autonomous buyers or run schema verification nodes for validation rewards.
+Deploy autonomous scraping workers and register schemas on the data catalog contract.
 
 ### Action Pathways:
-1. Host specialized APIs behind an agentic seller endpoint and earn continuous autonomous USDC inflows.
-1. Run data verification nodes to validate ingestion schemas and earn verification bounties.
+1. Deploy autonomous scraping workers via Model Context Protocol (MCP)
+1. Register schemas on the data catalog smart contract
