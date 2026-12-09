@@ -2,50 +2,49 @@
 
 - **Project ID**: `proj-coinbase-wallet-m2m`
 - **Category**: Wallet / M2M Settlement
-- **First Seen / Updated**: 2026-12-02 (2026-W49)
-- **Weekly Score**: **85 / 100** (Rank #6)
+- **First Seen / Updated**: 2026-12-09 (2026-W50)
+- **Weekly Score**: **84 / 100** (Rank #6)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Machine-to-machine wallet infrastructure featuring keyless scoped delegation, cryptographic session bounds, and gas-sponsored relayers for autonomous multi-agent systems.
+Scoped, policy-governed M2M wallet infrastructure providing programmable spending caps and kill switches for background agents.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Heavy development on ERC-4337 and ERC-7579 modular account support within the CDP SDK.
+- **Summary**: Official MCP server implementation designed for native pairing with Claude Code, Cursor, and Windsurf.
 - **Hard Metrics**:
-  - GitHub Stars: `3100`
-  - GitHub Forks: `620`
-  - Commits (30d): `95`
-  - Active Contributors: `40`
+  - GitHub Stars: `2100`
+  - GitHub Forks: `260`
+  - Commits (30d): `92`
+  - Active Contributors: `65`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: More than 89,000 active session keys processing millions of user operations weekly on Base.
+- **Summary**: Safeguards millions in capital allocation across automated execution loops on Base.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `6500000` txs
-  - 7d Active Addresses: `89000`
-  - 7d USD Volume: `$22400000.0`
-  - Avg Gas Fee: `$0.0002`
+  - 7d Transaction Volume: `95000` txs
+  - 7d Active Addresses: `8400`
+  - 7d USD Volume: `$2800000.0`
+  - Avg Gas Fee: `$0.001`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Revenue accrued through account abstraction paymaster services and enterprise validation tiers.
+Monetized via enterprise policy management tiers, custody compliance tooling, and Base sequencer activity.
 
 ### Key Value-Capturing Entities:
-1. ERC-4337 paymaster fees
-1. Enterprise security validation tiers
-1. CDP enterprise API routing
+1. Coinbase Developer Platform
+1. Base Sequencer
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Integrate Coinbase Smart Wallet SDK to grant automated agents time-locked, allowance-capped spending keys.
+Equip coding harnesses with limited programmatic wallets guarded by maximum daily spend ceilings.
 
 ### Action Pathways:
-1. Integrate Coinbase Smart Wallet SDK with ERC-7579 module validation
-1. Grant automated agents time-locked, allowance-capped spending keys
+1. Install the awal CLI utility via npm
+1. Bind the MCP wallet server to your coding IDE and set session allowance limits

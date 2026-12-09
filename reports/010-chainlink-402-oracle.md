@@ -2,49 +2,49 @@
 
 - **Project ID**: `proj-chainlink-402-oracle`
 - **Category**: Oracle / Data Feeds
-- **First Seen / Updated**: 2026-12-02 (2026-W49)
-- **Weekly Score**: **79 / 100** (Rank #10)
+- **First Seen / Updated**: 2026-12-09 (2026-W50)
+- **Weekly Score**: **78 / 100** (Rank #10)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-A specialized decentralized oracle mechanism using Chainlink CRE and Functions to verify off-chain HTTP 402 API fulfillments and receipts before unlocking escrow payments.
+Brings micropayment capability to Chainlink Runtime Environment (CRE) and DONs, enabling pay-per-call verifiable compute.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Functions verification adapters and CRE-compatible contract triggers linked to automated resolution jobs.
+- **Summary**: Reference workflows and adapter libraries enabling HTTP 402 resolution within the Chainlink Runtime Environment.
 - **Hard Metrics**:
-  - GitHub Stars: `860`
-  - GitHub Forks: `135`
-  - Commits (30d): `42`
-  - Active Contributors: `16`
+  - GitHub Stars: `2400`
+  - GitHub Forks: `310`
+  - Commits (30d): `64`
+  - Active Contributors: `72`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Processes 45,000+ daily API settlement attestations across multiple EVM networks with aggregated off-chain consensus receipts.
+- **Summary**: Executes tens of thousands of CRE consensus jobs across multi-chain oracle networks.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `315000` txs
-  - 7d Active Addresses: `1600`
-  - 7d USD Volume: `$1200000.0`
-  - Avg Gas Fee: `$0.0012`
+  - 7d Transaction Volume: `90000` txs
+  - 7d Active Addresses: `4100`
+  - 7d USD Volume: `$315000.0`
+  - Avg Gas Fee: `$0.0025`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-LINK token consumption per cryptographic attestation call and escrow automated resolution verification.
+Query fees collected in stablecoins or LINK and distributed to DON node operators providing consensus verification.
 
 ### Key Value-Capturing Entities:
-1. LINK token oracle fee consumption
-1. Chainlink DON node operator rewards
+1. Decentralized Oracle Networks (DONs)
+1. Node Operators
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Deploy custom Functions scripts verifying HTTP 402 returns to automate escrow triggers.
+Trigger and query decentralized oracles without long-term subscription lockups.
 
 ### Action Pathways:
-1. Deploy custom Chainlink Functions scripts that verify HTTP 402 return codes
-1. Issue autonomous release signatures to escrow smart contracts
+1. Deploy CRE workflows through the official Chainlink CLI
+1. Route HTTP Triggers directly to x402-gated data sources for on-demand data feeds

@@ -2,49 +2,49 @@
 
 - **Project ID**: `proj-farcaster-frame-402`
 - **Category**: SocialFi / Mini-Apps
-- **First Seen / Updated**: 2026-12-02 (2026-W49)
-- **Weekly Score**: **83 / 100** (Rank #7)
+- **First Seen / Updated**: 2026-12-09 (2026-W50)
+- **Weekly Score**: **81 / 100** (Rank #7)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Interactive social frames running on Farcaster/Neynar that trigger micro-tier content reveals, programmatic tip-streaming, and dynamic unlocks using inline HTTP 402 requests.
+Extends Farcaster Mini Apps with native x402 payment handshakes to tokenize in-feed interactions, premium channels, and media.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Fast-growing community repo offering miniapp frame modules and social paywall action packs.
+- **Summary**: Modular Next.js edge route middleware and templates extending the standard Farcaster Frame v2 SDK.
 - **Hard Metrics**:
-  - GitHub Stars: `730`
-  - GitHub Forks: `160`
+  - GitHub Stars: `920`
+  - GitHub Forks: `210`
   - Commits (30d): `45`
-  - Active Contributors: `18`
+  - Active Contributors: `28`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Strong social-native engagement with 310,000+ weekly frame transactions across tens of thousands of wallets.
+- **Summary**: Consistently active across thousands of Mini Apps deployed on OP Mainnet and Base.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `310000` txs
-  - 7d Active Addresses: `42000`
-  - 7d USD Volume: `$850000.0`
-  - Avg Gas Fee: `$0.0007`
+  - 7d Transaction Volume: `65000` txs
+  - 7d Active Addresses: `14000`
+  - 7d USD Volume: `$84000.0`
+  - Avg Gas Fee: `$0.0006`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Micro transaction splits between frame host relayers and protocol creator pools.
+Relayer gas-sponsorship surcharges accompanied by optional application-level creator tipping cuts.
 
 ### Key Value-Capturing Entities:
-1. Protocol creator incentives (0.5% split fee)
-1. Frame host relayers
+1. Frame Relayers
+1. Mini App Developers
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Clone template repositories to configure payment-gated miniapps and feeds.
+Launch gated social experiences and microtransaction mini apps directly inside social feeds.
 
 ### Action Pathways:
-1. Clone the Frames v2 template and configure payment-gated metadata hooks
-1. Launch interactive paid polls, premium feeds, or tools directly on Farcaster
+1. Clone the farcaster-miniapp-x402 starter repository
+1. Implement gated route challenge verification inside /api/frame-gate

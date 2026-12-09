@@ -2,49 +2,49 @@
 
 - **Project ID**: `proj-paywall-protocol`
 - **Category**: Developer Tools / Content Monetization
-- **First Seen / Updated**: 2026-12-02 (2026-W49)
+- **First Seen / Updated**: 2026-12-09 (2026-W50)
 - **Weekly Score**: **87 / 100** (Rank #4)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Zero-code, self-hosted middleware converting standard web routes and static sites into cryptographic pay-per-request endpoints via HTTP 402.
+Smart-contract middleware turning static digital assets, RPCs, and vector databases into x402-governed pay-per-read endpoints.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Fastify, Express, and Next.js 15+ edge adapters for seamless HTTP 402 challenge-response verification.
+- **Summary**: Extensive library of middleware packages across npm, PyPI, and crates.io supporting fast route wrapping.
 - **Hard Metrics**:
-  - GitHub Stars: `1150`
-  - GitHub Forks: `140`
-  - Commits (30d): `88`
-  - Active Contributors: `22`
+  - GitHub Stars: `1250`
+  - GitHub Forks: `145`
+  - Commits (30d): `62`
+  - Active Contributors: `48`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Over 2,400 active gateway domains utilizing 402 JWT headers across compute payloads and context queries.
+- **Summary**: Powers over a million automated access passes each week across Base and Arbitrum.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `380000` txs
-  - 7d Active Addresses: `18500`
-  - 7d USD Volume: `$1900000.0`
-  - Avg Gas Fee: `$0.0006`
+  - 7d Transaction Volume: `1200000` txs
+  - 7d Active Addresses: `22000`
+  - 7d USD Volume: `$240000.0`
+  - Avg Gas Fee: `$0.0007`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Non-custodial invoice gateway fees and enterprise-tier analytics subscriptions.
+A 1.5% protocol surcharge is deducted on disbursements, funding burn mechanisms and staking pools.
 
 ### Key Value-Capturing Entities:
-1. Platform gateway fee (0.25% or $0.001/unlock)
-1. Enterprise analytics subscriptions
+1. Paywall DAO
+1. Staking Pool Participants
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Mount gateway containers onto reverse proxies for instant API endpoint monetization.
+Monetize proprietary APIs and documentation on a granular per-call basis.
 
 ### Action Pathways:
-1. Mount @x402/gateway container on Envoy, Nginx, or Cloudflare Workers
-1. Monetize private model context and compute endpoints
+1. Wrap API routes using the x402_paywall decorator in FastAPI or Express
+1. Set dynamic per-call pricing in USDC directly in endpoint headers

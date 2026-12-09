@@ -2,50 +2,49 @@
 
 - **Project ID**: `proj-auto-compute-node`
 - **Category**: DePIN / Distributed Compute
-- **First Seen / Updated**: 2026-12-02 (2026-W49)
-- **Weekly Score**: **82 / 100** (Rank #8)
+- **First Seen / Updated**: 2026-12-09 (2026-W50)
+- **Weekly Score**: **80 / 100** (Rank #8)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-A decentralized computing execution fabric where autonomous agents bid on, spin up, and pay per second of GPU/CPU serverless inference without SaaS credit cards.
+P2P compute provisioning layer allowing sandboxed agent workloads to acquire GPU/CPU cycles dynamically via streaming stablecoins.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Peer-to-peer compute daemons and DePIN agent orchestrators with rapid issue turnaround.
+- **Summary**: Go and Rust daemon runtime with integrated support for Docker sandboxes, WASM, and confidential VMs.
 - **Hard Metrics**:
   - GitHub Stars: `1420`
-  - GitHub Forks: `210`
-  - Commits (30d): `115`
-  - Active Contributors: `28`
+  - GitHub Forks: `175`
+  - Commits (30d): `56`
+  - Active Contributors: `39`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Thousands of decentralized GPU nodes streaming compute settlements across Base and Solana.
+- **Summary**: Spans over 1,200 active nodes verifying computations with cryptographic attestations.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `520000` txs
-  - 7d Active Addresses: `1850`
-  - 7d USD Volume: `$2100000.0`
-  - Avg Gas Fee: `$0.001`
+  - 7d Transaction Volume: `45000` txs
+  - 7d Active Addresses: `2100`
+  - 7d USD Volume: `$190000.0`
+  - Avg Gas Fee: `$0.002`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Compute brokerage spreads, node slashing collateral, and compute reservation deposits.
+A 5% protocol fee levied on compute revenues, enforced by validator staking and proof slashing.
 
 ### Key Value-Capturing Entities:
-1. Compute brokerage spread (2.0%)
-1. Node slashing collateral
-1. Compute reservation deposits
+1. Compute Node Operators
+1. Auto Compute DAO
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Operate an inference worker daemon or connect agent pipelines to network inference APIs.
+Monetize spare GPU resources or procure on-demand sandboxed execution for agentic tasks.
 
 ### Action Pathways:
-1. Run an inference worker daemon to earn continuous USDC streaming revenue
-1. Point LangChain or AI agent compute backend to the node network via API URL
+1. Run the compute provider client via 'autonode run --gpu'
+1. Dispatch on-demand inference jobs programmatically using x402 headers

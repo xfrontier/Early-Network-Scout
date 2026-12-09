@@ -2,49 +2,49 @@
 
 - **Project ID**: `proj-micro-stream-yield`
 - **Category**: DeFi / Yield Aggregator
-- **First Seen / Updated**: 2026-12-02 (2026-W49)
-- **Weekly Score**: **80 / 100** (Rank #9)
+- **First Seen / Updated**: 2026-12-09 (2026-W50)
+- **Weekly Score**: **79 / 100** (Rank #9)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-A continuous yield-optimizer routing idle liquidity within agent streaming balance channels into high-efficiency DeFi protocols until tapped by micro-billing.
+Automated treasury vaults routing idle machine balances into overnight lending pools while ensuring instant x402 payment liquidity.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Audited v1.2 streaming contracts and yield rebalancing vaults with invariant test suites.
+- **Summary**: Audited ERC-4626 vault wrappers with immediate withdrawal queues designed for high-frequency agent wallets.
 - **Hard Metrics**:
-  - GitHub Stars: `510`
-  - GitHub Forks: `65`
+  - GitHub Stars: `780`
+  - GitHub Forks: `85`
   - Commits (30d): `38`
-  - Active Contributors: `12`
+  - Active Contributors: `22`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Holds $14.8M TVL locked in intermediate buffers offering 4.8% blended APY on unspent balances.
+- **Summary**: Manages over $22.5M in autonomous agent float across Base and Arbitrum lending protocols.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `94000` txs
-  - 7d Active Addresses: `3100`
-  - 7d USD Volume: `$4100000.0`
-  - Avg Gas Fee: `$0.0009`
+  - 7d Transaction Volume: `28000` txs
+  - 7d Active Addresses: `1850`
+  - 7d USD Volume: `$560000.0`
+  - Avg Gas Fee: `$0.0011`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Extracts performance fees on yield generated from idle streaming buffer capital.
+A 10% performance cut on realized yield distributed to vault stakers and protocol governance.
 
 ### Key Value-Capturing Entities:
-1. Streaming buffer yield performance fee (10%)
-1. Protocol treasury reserve
+1. Yield Vault DAO
+1. Governance Stakers
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Deposit idle agent reserves into yield vaults or integrate the SDK into multi-agent systems.
+Maximize returns on idle stablecoin reserves held by autonomous operating daemons.
 
 ### Action Pathways:
-1. Deposit idle agent treasury reserves into the streaming yield smart contract
-1. Integrate SDK to generate yield during off-peak machine execution intervals
+1. Deploy the YieldBufferUSDC.sol wrapper to wrap operational agent balances
+1. Connect automated sweepers to redirect unspent balances to lending markets
