@@ -2,49 +2,50 @@
 
 - **Project ID**: `proj-usdc-micro-router`
 - **Category**: DeFi / Liquidity Routing
-- **First Seen / Updated**: 2026-12-09 (2026-W50)
-- **Weekly Score**: **89 / 100** (Rank #3)
+- **First Seen / Updated**: 2026-12-16 (2026-W51)
+- **Weekly Score**: **90 / 100** (Rank #3)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Low-latency liquidity routing engine specialized for sub-cent stablecoin settlements across rollup clusters via session batching.
+State-channel and batch-clearing router aggregate designed for sub-cent USDC settlements and ultra-low latency.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: High-performance Rust routing core accompanied by ERC-4337 and EIP-7702 account delegation smart contracts.
+- **Summary**: High-performance cryptographic verification library achieving sub-15ms off-chain counter-signatures.
 - **Hard Metrics**:
-  - GitHub Stars: `820`
-  - GitHub Forks: `110`
-  - Commits (30d): `78`
-  - Active Contributors: `34`
+  - GitHub Stars: `1290`
+  - GitHub Forks: `140`
+  - Commits (30d): `45`
+  - Active Contributors: `85`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Facilitates sub-second finality with sub-millicent gas overhead via aggregated rollups.
+- **Summary**: Millions of off-chain agent micropayments batched into minimal on-chain zk-rollup transactions.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `320000` txs
-  - 7d Active Addresses: `12500`
-  - 7d USD Volume: `$1120000.0`
-  - Avg Gas Fee: `$0.0008`
+  - 7d Transaction Volume: `8900000` txs
+  - 7d Active Addresses: `25000`
+  - 7d USD Volume: `$4100000.0`
+  - Avg Gas Fee: `$2e-05`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Captures a 0.05% routing slice or a fixed toll per batch rollup submission.
+A 0.02% routing spread is captured across settlement batches, yielding returns for liquidity providers.
 
 ### Key Value-Capturing Entities:
-1. Micro Router Treasury
-1. Batch Relayer Nodes
+1. Batch Sequencer
+1. Liquidity Providers
+1. ZK Prover Nodes
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Leverage payment channels to compress high-frequency agent API calls into single rollup checkpoints.
+Integrate the micro-router smart contract client or deposit liquidity into destination pools.
 
 ### Action Pathways:
-1. Deploy ephemeral payment channels via the Micro Router TypeScript SDK
-1. Batch up to 500 API calls into single rollup settlement verifications
+1. Deploy the MicroRouter smart contract client for high-frequency agent-to-API telemetry
+1. Provide USDC liquidity to single-sided settlement pools

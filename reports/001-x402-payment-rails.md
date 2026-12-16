@@ -2,50 +2,50 @@
 
 - **Project ID**: `proj-x402-payment-rails`
 - **Category**: x402 Infrastructure / Micropayments
-- **First Seen / Updated**: 2026-12-09 (2026-W50)
+- **First Seen / Updated**: 2026-12-16 (2026-W51)
 - **Weekly Score**: **96 / 100** (Rank #1)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Revives the HTTP 402 Payment Required standard into an open, transport-agnostic microtransaction rail enabling autonomous agents to settle cryptographic receipts without manual sessions.
+An open HTTP standard implementation reviving status code 402 Payment Required for autonomous AI agent micropayments via signed cryptographic headers.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Core specification and SDKs across TypeScript, Go, Python, and Ruby governed by the x402 Foundation and Coinbase.
+- **Summary**: Rapid developer adoption across Node.js, Python, Go, and Rust SDKs with strong open-source contribution.
 - **Hard Metrics**:
-  - GitHub Stars: `3850`
-  - GitHub Forks: `180`
-  - Commits (30d): `140`
-  - Active Contributors: `420`
+  - GitHub Stars: `4820`
+  - GitHub Forks: `450`
+  - Commits (30d): `340`
+  - Active Contributors: `120`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Processes high-throughput micro-settlements predominantly across Base and Solana with minimal fee overhead.
+- **Summary**: High-velocity micro-settlement volume primarily conducted in USDC on Base and Solana.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `1015000` txs
-  - 7d Active Addresses: `42000`
-  - 7d USD Volume: `$203000.0`
-  - Avg Gas Fee: `$0.0005`
+  - 7d Transaction Volume: `15000000` txs
+  - 7d Active Addresses: `78000`
+  - 7d USD Volume: `$6500000.0`
+  - Avg Gas Fee: `$0.0001`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Facilitator engines capture 10–25 bps on high-volume settlements, coupled with network sequencing yield on Base L2.
+Neutral protocol where facilitator nodes capture a 0.05%-0.1% processing margin or fixed verification fees.
 
 ### Key Value-Capturing Entities:
-1. Facilitator Engines
-1. Base Sequencer
-1. Settlement Gateways
+1. Facilitator Nodes
+1. API Gateways
+1. Settlement Relayers
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Integrate the middleware package into Express/Next.js services and run sandbox verification.
+Integrate client middleware into serverless gateways or run settlement facilitator nodes.
 
 ### Action Pathways:
-1. Install @x402/middleware for route-level challenge verification
-1. Test microtransaction settlements on Base Sepolia via CDP Facilitator sandboxes
+1. Integrate @x402/middleware into API gateways (Cloudflare Worker/FastAPI)
+1. Register facilitator nodes on the Linux Foundation/x402 registry

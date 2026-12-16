@@ -2,49 +2,50 @@
 
 - **Project ID**: `proj-micro-stream-yield`
 - **Category**: DeFi / Yield Aggregator
-- **First Seen / Updated**: 2026-12-09 (2026-W50)
-- **Weekly Score**: **79 / 100** (Rank #9)
+- **First Seen / Updated**: 2026-12-16 (2026-W51)
+- **Weekly Score**: **77 / 100** (Rank #9)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Automated treasury vaults routing idle machine balances into overnight lending pools while ensuring instant x402 payment liquidity.
+A yield-bearing liquidity layer for machine treasuries unbundling yield by the second to offset agent API expenses.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Audited ERC-4626 vault wrappers with immediate withdrawal queues designed for high-frequency agent wallets.
+- **Summary**: Audited automated rebalancing adapters feeding liquid restaking returns into streaming payment contracts.
 - **Hard Metrics**:
-  - GitHub Stars: `780`
-  - GitHub Forks: `85`
-  - Commits (30d): `38`
-  - Active Contributors: `22`
+  - GitHub Stars: `860`
+  - GitHub Forks: `95`
+  - Commits (30d): `24`
+  - Active Contributors: `32`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Manages over $22.5M in autonomous agent float across Base and Arbitrum lending protocols.
+- **Summary**: Over $20M in stable TVL generating continuous yields to sponsor real-time agent utility calls.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `28000` txs
-  - 7d Active Addresses: `1850`
-  - 7d USD Volume: `$560000.0`
-  - Avg Gas Fee: `$0.0011`
+  - 7d Transaction Volume: `120000` txs
+  - 7d Active Addresses: `4100`
+  - 7d USD Volume: `$22400000.0`
+  - Avg Gas Fee: `$0.0002`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-A 10% performance cut on realized yield distributed to vault stakers and protocol governance.
+Protocol levies a 10% performance fee on accrued yield directed towards treasury reserves.
 
 ### Key Value-Capturing Entities:
-1. Yield Vault DAO
-1. Governance Stakers
+1. Treasury Vaults
+1. Underlying Lending Markets
+1. Protocol Governance
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Maximize returns on idle stablecoin reserves held by autonomous operating daemons.
+Connect agent operational balances to smart vaults to earn yield that pays for APIs.
 
 ### Action Pathways:
-1. Deploy the YieldBufferUSDC.sol wrapper to wrap operational agent balances
-1. Connect automated sweepers to redirect unspent balances to lending markets
+1. Connect agent treasury wallets to YieldStreamVault via smart contract interfaces
+1. Deposit excess operating capital to offset continuous API query expenses

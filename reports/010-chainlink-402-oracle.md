@@ -2,49 +2,50 @@
 
 - **Project ID**: `proj-chainlink-402-oracle`
 - **Category**: Oracle / Data Feeds
-- **First Seen / Updated**: 2026-12-09 (2026-W50)
-- **Weekly Score**: **78 / 100** (Rank #10)
+- **First Seen / Updated**: 2026-12-16 (2026-W51)
+- **Weekly Score**: **75 / 100** (Rank #10)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Brings micropayment capability to Chainlink Runtime Environment (CRE) and DONs, enabling pay-per-call verifiable compute.
+Oracle attestation adapter proving to smart contracts that off-chain API queries were settled via x402 handshakes.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Reference workflows and adapter libraries enabling HTTP 402 resolution within the Chainlink Runtime Environment.
+- **Summary**: Comprehensive set of reference adapters integrated into Chainlink Functions and CCIP suites.
 - **Hard Metrics**:
-  - GitHub Stars: `2400`
-  - GitHub Forks: `310`
-  - Commits (30d): `64`
-  - Active Contributors: `72`
+  - GitHub Stars: `1650`
+  - GitHub Forks: `210`
+  - Commits (30d): `48`
+  - Active Contributors: `40`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Executes tens of thousands of CRE consensus jobs across multi-chain oracle networks.
+- **Summary**: Over a million attestation calls securing conditional escrow releases across EVM networks.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `90000` txs
-  - 7d Active Addresses: `4100`
-  - 7d USD Volume: `$315000.0`
-  - Avg Gas Fee: `$0.0025`
+  - 7d Transaction Volume: `1100000` txs
+  - 7d Active Addresses: `8500`
+  - 7d USD Volume: `$3000000.0`
+  - Avg Gas Fee: `$0.0005`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Query fees collected in stablecoins or LINK and distributed to DON node operators providing consensus verification.
+Node operators earn LINK and gas token payments per cryptographic receipt verification request.
 
 ### Key Value-Capturing Entities:
-1. Decentralized Oracle Networks (DONs)
-1. Node Operators
+1. Chainlink Node Operators
+1. Escrow Contracts
+1. Oracle Facilitators
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Trigger and query decentralized oracles without long-term subscription lockups.
+Use the 402 receiver smart contract interface or validate x402 facilitator logs as a node operator.
 
 ### Action Pathways:
-1. Deploy CRE workflows through the official Chainlink CLI
-1. Route HTTP Triggers directly to x402-gated data sources for on-demand data feeds
+1. Implement Chainlink402Receiver in smart contracts to unlock automated conditional escrow based on verifiable API query receipts
+1. Run an attestation oracle node for x402 facilitator log validation

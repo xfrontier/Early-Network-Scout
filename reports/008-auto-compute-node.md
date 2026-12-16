@@ -2,49 +2,50 @@
 
 - **Project ID**: `proj-auto-compute-node`
 - **Category**: DePIN / Distributed Compute
-- **First Seen / Updated**: 2026-12-09 (2026-W50)
-- **Weekly Score**: **80 / 100** (Rank #8)
+- **First Seen / Updated**: 2026-12-16 (2026-W51)
+- **Weekly Score**: **79 / 100** (Rank #8)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-P2P compute provisioning layer allowing sandboxed agent workloads to acquire GPU/CPU cycles dynamically via streaming stablecoins.
+Decentralized compute orchestration allowing AI agents to stream micropayments to rent GPU/CPU capacity in real time.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Go and Rust daemon runtime with integrated support for Docker sandboxes, WASM, and confidential VMs.
+- **Summary**: Container worker engine with zero-knowledge proof of execution (zkPoE) mechanics.
 - **Hard Metrics**:
   - GitHub Stars: `1420`
-  - GitHub Forks: `175`
-  - Commits (30d): `56`
-  - Active Contributors: `39`
+  - GitHub Forks: `135`
+  - Commits (30d): `50`
+  - Active Contributors: `63`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Spans over 1,200 active nodes verifying computations with cryptographic attestations.
+- **Summary**: Thousands of GPU worker nodes delivering continuous inference compute via streaming micropayments.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `45000` txs
+  - 7d Transaction Volume: `240000` txs
   - 7d Active Addresses: `2100`
-  - 7d USD Volume: `$190000.0`
-  - Avg Gas Fee: `$0.002`
+  - 7d USD Volume: `$380000.0`
+  - Avg Gas Fee: `$0.0004`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-A 5% protocol fee levied on compute revenues, enforced by validator staking and proof slashing.
+2% burn fee of native protocol tokens per compute cycle alongside node operator stake requirements.
 
 ### Key Value-Capturing Entities:
-1. Compute Node Operators
-1. Auto Compute DAO
+1. Compute Providers
+1. Agent Runtimes
+1. Protocol Burn Reserve
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Monetize spare GPU resources or procure on-demand sandboxed execution for agentic tasks.
+Join the DePIN compute fleet with GPU hardware or route agent LLM inference off-chain.
 
 ### Action Pathways:
-1. Run the compute provider client via 'autonode run --gpu'
-1. Dispatch on-demand inference jobs programmatically using x402 headers
+1. Spin up an underutilized GPU rig using auto-compute-cli join to earn stablecoin streaming rewards
+1. Integrate client API to allow inference offloading for local LLM agents

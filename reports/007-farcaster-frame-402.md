@@ -2,49 +2,50 @@
 
 - **Project ID**: `proj-farcaster-frame-402`
 - **Category**: SocialFi / Mini-Apps
-- **First Seen / Updated**: 2026-12-09 (2026-W50)
+- **First Seen / Updated**: 2026-12-16 (2026-W51)
 - **Weekly Score**: **81 / 100** (Rank #7)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Extends Farcaster Mini Apps with native x402 payment handshakes to tokenize in-feed interactions, premium channels, and media.
+An interactive extension connecting Farcaster v2 Frames and Mini-Apps with x402 payment headers for social micro-transactions.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Modular Next.js edge route middleware and templates extending the standard Farcaster Frame v2 SDK.
+- **Summary**: Next.js template ecosystem enabling rapid creation of feed-native pay-per-action interfaces.
 - **Hard Metrics**:
-  - GitHub Stars: `920`
-  - GitHub Forks: `210`
-  - Commits (30d): `45`
+  - GitHub Stars: `980`
+  - GitHub Forks: `180`
+  - Commits (30d): `36`
   - Active Contributors: `28`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Consistently active across thousands of Mini Apps deployed on OP Mainnet and Base.
+- **Summary**: Active micro-tipping and interactive content unlock transactions executed across Base.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `65000` txs
-  - 7d Active Addresses: `14000`
-  - 7d USD Volume: `$84000.0`
-  - Avg Gas Fee: `$0.0006`
+  - 7d Transaction Volume: `310000` txs
+  - 7d Active Addresses: `18500`
+  - 7d USD Volume: `$450000.0`
+  - Avg Gas Fee: `$0.0001`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Relayer gas-sponsorship surcharges accompanied by optional application-level creator tipping cuts.
+1.5% micro-fee split distributed between creator, frame hosting gateway, and transaction relayer.
 
 ### Key Value-Capturing Entities:
-1. Frame Relayers
-1. Mini App Developers
+1. Content Creators
+1. Frame Hosts
+1. Protocol Relayers
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Launch gated social experiences and microtransaction mini apps directly inside social feeds.
+Fork the frame template to monetize decentralized social content or launch on Warpcast.
 
 ### Action Pathways:
-1. Clone the farcaster-miniapp-x402 starter repository
-1. Implement gated route challenge verification inside /api/frame-gate
+1. Clone the template repo frames-x402-starter to build pay-per-action decentralized social apps
+1. Launch interactive monetization campaigns directly on Warpcast
