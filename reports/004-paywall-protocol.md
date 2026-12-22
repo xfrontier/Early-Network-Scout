@@ -2,50 +2,49 @@
 
 - **Project ID**: `proj-paywall-protocol`
 - **Category**: Developer Tools / Content Monetization
-- **First Seen / Updated**: 2026-12-16 (2026-W51)
-- **Weekly Score**: **87 / 100** (Rank #4)
+- **First Seen / Updated**: 2026-12-22 (2026-W52)
+- **Weekly Score**: **88 / 100** (Rank #4)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-A headless reverse-proxy gateway translating standard Web2 HTTP endpoints into per-request crypto-monetized APIs.
+Zero-configuration paywall middleware generating ephemeral verifiable JWTs upon on-chain micro-settlement for APIs and digital media.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Broad support for reverse proxy runtimes including Envoy, Nginx, Vercel, and Cloudflare plugins.
+- **Summary**: Provides official edge runtime adapters for Cloudflare Workers, Next.js Edge, and FastAPI.
 - **Hard Metrics**:
-  - GitHub Stars: `2100`
-  - GitHub Forks: `210`
-  - Commits (30d): `68`
-  - Active Contributors: `52`
+  - GitHub Stars: `740`
+  - GitHub Forks: `120`
+  - Commits (30d): `19`
+  - Active Contributors: `19`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Continuous flow of daily HTTP 402 clear cycles across hundreds of verified paid data endpoints.
+- **Summary**: 390+ live content publishers minting 1.25M daily access tokens at a median price of $0.02 USDC.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `8400000` txs
-  - 7d Active Addresses: `18000`
-  - 7d USD Volume: `$1200000.0`
-  - Avg Gas Fee: `$0.0001`
+  - 7d Transaction Volume: `8750000` txs
+  - 7d Active Addresses: `64000`
+  - 7d USD Volume: `$175000.0`
+  - Avg Gas Fee: `$0.0006`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Captures 0.25% protocol fee on throughput, alongside staking requirements for endpoint uptime guarantees.
+Gateway take-rate on paywall unlocks combined with enterprise token staking tiers.
 
 ### Key Value-Capturing Entities:
-1. Proxy Operators
-1. Staking Curators
-1. API Providers
+1. 1.0% gateway unlock fee
+1. Enterprise staking fee reduction model
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Wrap existing endpoints with container proxies or stake on reputable API providers.
+Edge proxy deployment and header-based monetization configuration.
 
 ### Action Pathways:
-1. Deploy via Docker or Cloudflare Workers: wrap any existing API endpoint with paywall-proxy
-1. Stake assets on reputable endpoint providers to share query revenue
+1. Drop the Paywall Protocol middleware onto CDN/edge proxy routes
+1. Define token or per-article price rules via standard HTTP response headers to monetize public content

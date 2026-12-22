@@ -626,6 +626,49 @@
             ]
           }
         }
+      },
+      {
+        "week": "2026-W52",
+        "date": "2026-12-22",
+        "rank": 1,
+        "score": 95,
+        "is_in_top10": true,
+        "status": "active",
+        "card_details": {
+          "core_value": "Standardizes the HTTP 402 status code into an EVM-compatible payment protocol enabling autonomous AI agents to negotiate and settle sub-cent API requests on-chain.",
+          "developer_code_ecosystem": {
+            "summary": "Active multi-repo ecosystem across core SDK and facilitator implementations with weekly Model Context Protocol integrations.",
+            "metrics": {
+              "github_stars": 1850,
+              "github_forks": 340,
+              "commits_30d": 42,
+              "active_contributors": 48
+            }
+          },
+          "onchain_network_dynamics": {
+            "summary": "Over 165M verified micropayment handshakes and $18.5M cumulative volume settled on Base with sub-cent gas overhead.",
+            "metrics": {
+              "tx_count_7d": 24000000,
+              "active_addresses_7d": 185000,
+              "volume_usd_7d": 2800000.0,
+              "avg_gas_usd": 0.0008
+            }
+          },
+          "value_capture_analysis": {
+            "summary": "Protocol facilitator fee on settled transactions with dynamic spreads on specialized privacy rails.",
+            "entities": [
+              "0.1%-0.5% protocol facilitator fee",
+              "Dynamic privacy/stealth rail spread"
+            ]
+          },
+          "actionable_path_for_individuals": {
+            "summary": "Developer middleware integration and facilitator node operation.",
+            "paths": [
+              "Add @x402/express or @x402/next middleware to paywall REST/JSON API endpoints",
+              "Implement an x402 facilitator endpoint to settle incoming signed authorizations on Base L2"
+            ]
+          }
+        }
       }
     ]
   },
@@ -1251,6 +1294,49 @@
             ]
           }
         }
+      },
+      {
+        "week": "2026-W52",
+        "date": "2026-12-22",
+        "rank": 2,
+        "score": 93,
+        "is_in_top10": true,
+        "status": "active",
+        "card_details": {
+          "core_value": "Modular development kit extending AgentKit to equip AI agents with on-chain identities, smart accounts, DeFi trade routing, and programmatic contract deployment.",
+          "developer_code_ecosystem": {
+            "summary": "High-cadence pull request activity with specialized action providers including Uniswap v4 hooks and Aave v3 positions.",
+            "metrics": {
+              "github_stars": 2450,
+              "github_forks": 630,
+              "commits_30d": 78,
+              "active_contributors": 85
+            }
+          },
+          "onchain_network_dynamics": {
+            "summary": "Drives over 12% of all Base ERC-4337 UserOperations with 23k+ smart accounts and 480k daily contract interactions.",
+            "metrics": {
+              "tx_count_7d": 3360000,
+              "active_addresses_7d": 23000,
+              "volume_usd_7d": 6200000.0,
+              "avg_gas_usd": 0.0012
+            }
+          },
+          "value_capture_analysis": {
+            "summary": "CDP paymaster sponsorship tiers, developer subscriptions, and embedded DEX swap routing split incentives.",
+            "entities": [
+              "CDP paymaster sponsorship tiers",
+              "Embedded DEX swap routing split incentives"
+            ]
+          },
+          "actionable_path_for_individuals": {
+            "summary": "Agent setup and automated strategy execution.",
+            "paths": [
+              "Install via npm install @coinbase/agentkit or pip install cdp-agentkit-core",
+              "Instantiate an autonomous agent with pre-funded session limits to run targeted liquidity maintenance or token arbitrage"
+            ]
+          }
+        }
       }
     ]
   },
@@ -1871,6 +1957,49 @@
             "paths": [
               "Deploy the MicroRouter smart contract client for high-frequency agent-to-API telemetry",
               "Provide USDC liquidity to single-sided settlement pools"
+            ]
+          }
+        }
+      },
+      {
+        "week": "2026-W52",
+        "date": "2026-12-22",
+        "rank": 3,
+        "score": 90,
+        "is_in_top10": true,
+        "status": "active",
+        "card_details": {
+          "core_value": "State channel and batch-clearing router aggregating high-frequency sub-cent agent micropayments into compressed L2 rollup proofs.",
+          "developer_code_ecosystem": {
+            "summary": "Formally verified smart contracts with continuous fuzz testing across L2 networks.",
+            "metrics": {
+              "github_stars": 910,
+              "github_forks": 145,
+              "commits_30d": 28,
+              "active_contributors": 24
+            }
+          },
+          "onchain_network_dynamics": {
+            "summary": "Compresses ~50,000 raw micro-transfers per batch with $4.2M daily aggregate clearing volume, slashing gas by 94%.",
+            "metrics": {
+              "tx_count_7d": 350000,
+              "active_addresses_7d": 18200,
+              "volume_usd_7d": 29400000.0,
+              "avg_gas_usd": 0.0003
+            }
+          },
+          "value_capture_analysis": {
+            "summary": "Compression routing rake shared between state verifiers and liquidity providers.",
+            "entities": [
+              "0.05% compression routing fee",
+              "State verifier and liquidity provider yield splits"
+            ]
+          },
+          "actionable_path_for_individuals": {
+            "summary": "Channel staking and streaming integration.",
+            "paths": [
+              "Stake USDC into routing channels to earn net-clearing yield",
+              "Integrate the router SDK into client software for streaming per-token or per-inference payments"
             ]
           }
         }
@@ -2498,6 +2627,49 @@
             ]
           }
         }
+      },
+      {
+        "week": "2026-W52",
+        "date": "2026-12-22",
+        "rank": 4,
+        "score": 88,
+        "is_in_top10": true,
+        "status": "active",
+        "card_details": {
+          "core_value": "Zero-configuration paywall middleware generating ephemeral verifiable JWTs upon on-chain micro-settlement for APIs and digital media.",
+          "developer_code_ecosystem": {
+            "summary": "Provides official edge runtime adapters for Cloudflare Workers, Next.js Edge, and FastAPI.",
+            "metrics": {
+              "github_stars": 740,
+              "github_forks": 120,
+              "commits_30d": 19,
+              "active_contributors": 19
+            }
+          },
+          "onchain_network_dynamics": {
+            "summary": "390+ live content publishers minting 1.25M daily access tokens at a median price of $0.02 USDC.",
+            "metrics": {
+              "tx_count_7d": 8750000,
+              "active_addresses_7d": 64000,
+              "volume_usd_7d": 175000.0,
+              "avg_gas_usd": 0.0006
+            }
+          },
+          "value_capture_analysis": {
+            "summary": "Gateway take-rate on paywall unlocks combined with enterprise token staking tiers.",
+            "entities": [
+              "1.0% gateway unlock fee",
+              "Enterprise staking fee reduction model"
+            ]
+          },
+          "actionable_path_for_individuals": {
+            "summary": "Edge proxy deployment and header-based monetization configuration.",
+            "paths": [
+              "Drop the Paywall Protocol middleware onto CDN/edge proxy routes",
+              "Define token or per-article price rules via standard HTTP response headers to monetize public content"
+            ]
+          }
+        }
       }
     ]
   },
@@ -3119,6 +3291,49 @@
             "paths": [
               "Implement the publisher CLI to monetize structured scraping pipelines",
               "Connect autonomous agents via the market's MCP tools endpoint"
+            ]
+          }
+        }
+      },
+      {
+        "week": "2026-W52",
+        "date": "2026-12-22",
+        "rank": 5,
+        "score": 86,
+        "is_in_top10": true,
+        "status": "active",
+        "card_details": {
+          "core_value": "Peer-to-peer data clearinghouse where AI agents buy and sell structured datasets with zero-knowledge verification of delivery.",
+          "developer_code_ecosystem": {
+            "summary": "Standardized schema integrations compatible with OpenBB and Ocean-style data models.",
+            "metrics": {
+              "github_stars": 1150,
+              "github_forks": 205,
+              "commits_30d": 35,
+              "active_contributors": 36
+            }
+          },
+          "onchain_network_dynamics": {
+            "summary": "1,450 active publisher nodes generating 68,000 daily query transactions and ~$890k monthly sales.",
+            "metrics": {
+              "tx_count_7d": 476000,
+              "active_addresses_7d": 1450,
+              "volume_usd_7d": 207000.0,
+              "avg_gas_usd": 0.0015
+            }
+          },
+          "value_capture_analysis": {
+            "summary": "Transaction rake on settled queries backed by publisher slashing mechanisms for bad data.",
+            "entities": [
+              "1.5% transaction rake on settled data queries",
+              "Data provider stake slashing pool"
+            ]
+          },
+          "actionable_path_for_individuals": {
+            "summary": "Feed packaging and marketplace listing.",
+            "paths": [
+              "Package real-time API or scraping feeds as x402-compliant endpoints",
+              "List the endpoints on the on-chain Bazaar directory to monetize machine requests"
             ]
           }
         }
@@ -3745,6 +3960,49 @@
             ]
           }
         }
+      },
+      {
+        "week": "2026-W52",
+        "date": "2026-12-22",
+        "rank": 6,
+        "score": 85,
+        "is_in_top10": true,
+        "status": "active",
+        "card_details": {
+          "core_value": "Hardware enclave/MPC delegated sub-wallet infrastructure enforcing granular spend caps and policy ceilings for autonomous agents.",
+          "developer_code_ecosystem": {
+            "summary": "Supported by the CDP team with plugins across major AI coding assistants and MCP servers.",
+            "metrics": {
+              "github_stars": 1520,
+              "github_forks": 295,
+              "commits_30d": 46,
+              "active_contributors": 52
+            }
+          },
+          "onchain_network_dynamics": {
+            "summary": "Over 36,000 active delegated agent sub-wallets transacting $1.85M in average daily automated volume.",
+            "metrics": {
+              "tx_count_7d": 840000,
+              "active_addresses_7d": 36000,
+              "volume_usd_7d": 12950000.0,
+              "avg_gas_usd": 0.0009
+            }
+          },
+          "value_capture_analysis": {
+            "summary": "Tiered enterprise licensing, specialized RPC routing fees, and integrated paymaster liquidity spreads.",
+            "entities": [
+              "Enterprise compliance licensing",
+              "Paymaster liquidity spreads"
+            ]
+          },
+          "actionable_path_for_individuals": {
+            "summary": "MCP server workflow configuration and spending policy setup.",
+            "paths": [
+              "Integrate the Coinbase Wallet MCP server into coding workflows (Claude, Cursor, Codex)",
+              "Define agent session keys using strict policy ceilings (max_amount per call) to prevent rogue agent overspending"
+            ]
+          }
+        }
       }
     ]
   },
@@ -4367,6 +4625,49 @@
             "paths": [
               "Clone the template repo frames-x402-starter to build pay-per-action decentralized social apps",
               "Launch interactive monetization campaigns directly on Warpcast"
+            ]
+          }
+        }
+      },
+      {
+        "week": "2026-W52",
+        "date": "2026-12-22",
+        "rank": 7,
+        "score": 82,
+        "is_in_top10": true,
+        "status": "active",
+        "card_details": {
+          "core_value": "Connects Farcaster v2 interactive frames with x402 micropayments for in-feed one-click content purchases, tipping, and subscription unlocks.",
+          "developer_code_ecosystem": {
+            "summary": "Open-source starter templates built on top of Frog framework and Next.js.",
+            "metrics": {
+              "github_stars": 660,
+              "github_forks": 135,
+              "commits_30d": 22,
+              "active_contributors": 28
+            }
+          },
+          "onchain_network_dynamics": {
+            "summary": "4,300 daily active interactive frames and over 98,000 completed frame transactions with a $0.12 average ticket size.",
+            "metrics": {
+              "tx_count_7d": 301000,
+              "active_addresses_7d": 22000,
+              "volume_usd_7d": 36120.0,
+              "avg_gas_usd": 0.0007
+            }
+          },
+          "value_capture_analysis": {
+            "summary": "Dynamic transaction fee split shared among developers, hosting gateways, and relayers.",
+            "entities": [
+              "0.5% dynamic transaction fee split",
+              "Relayer routing pool rake"
+            ]
+          },
+          "actionable_path_for_individuals": {
+            "summary": "Repository forking and interactive frame deployment.",
+            "paths": [
+              "Fork the frame-402-starter repository",
+              "Connect a paywall trigger to an interactive frame button to sell gated intelligence or AI generation prompts"
             ]
           }
         }
@@ -4996,6 +5297,49 @@
             ]
           }
         }
+      },
+      {
+        "week": "2026-W52",
+        "date": "2026-12-22",
+        "rank": 8,
+        "score": 81,
+        "is_in_top10": true,
+        "status": "active",
+        "card_details": {
+          "core_value": "Decentralized compute orchestrator enabling autonomous agents to lease spot GPU/CPU inference power by the second using micro-escrows.",
+          "developer_code_ecosystem": {
+            "summary": "Driver plugins bridging decentralized grids like Akash and io.net with local vLLM and Ollama engines.",
+            "metrics": {
+              "github_stars": 1320,
+              "github_forks": 215,
+              "commits_30d": 31,
+              "active_contributors": 44
+            }
+          },
+          "onchain_network_dynamics": {
+            "summary": "480 independent clusters online with 125,000+ settled GPU hours and $640k monthly compute-routed USDC.",
+            "metrics": {
+              "tx_count_7d": 160000,
+              "active_addresses_7d": 1100,
+              "volume_usd_7d": 149000.0,
+              "avg_gas_usd": 0.0011
+            }
+          },
+          "value_capture_analysis": {
+            "summary": "Compute coordination fee alongside staking requirements with downtime slashing for host clusters.",
+            "entities": [
+              "2.0% compute routing and coordination fee",
+              "Provider downtime and bad-inference slashing pool"
+            ]
+          },
+          "actionable_path_for_individuals": {
+            "summary": "Node hosting and automated Python compute client integration.",
+            "paths": [
+              "Run an inference runner container using the project Docker image to earn continuous streaming USDC",
+              "Integrate the Python compute client to dispatch heavy inference tasks automatically when local limits are reached"
+            ]
+          }
+        }
       }
     ]
   },
@@ -5620,6 +5964,49 @@
             ]
           }
         }
+      },
+      {
+        "week": "2026-W52",
+        "date": "2026-12-22",
+        "rank": 9,
+        "score": 80,
+        "is_in_top10": true,
+        "status": "active",
+        "card_details": {
+          "core_value": "Autonomous treasury manager routing idle agent working capital into liquid DeFi yield primitives with same-block liquidation availability.",
+          "developer_code_ecosystem": {
+            "summary": "Formally audited contract suite implementing zero-slippage rebalancing algorithms.",
+            "metrics": {
+              "github_stars": 530,
+              "github_forks": 95,
+              "commits_30d": 14,
+              "active_contributors": 21
+            }
+          },
+          "onchain_network_dynamics": {
+            "summary": "$14.8M TVL deployed across agent vaults delivering 4.9% average net APY and 99.8% single-block capital liquidity.",
+            "metrics": {
+              "tx_count_7d": 42000,
+              "active_addresses_7d": 2800,
+              "volume_usd_7d": 3100000.0,
+              "avg_gas_usd": 0.0014
+            }
+          },
+          "value_capture_analysis": {
+            "summary": "Performance fee levied on accrued yield above baseline benchmark rates directed to treasury reserves.",
+            "entities": [
+              "5.0% performance fee on excess accrued yield",
+              "Protocol insurance staking reserve"
+            ]
+          },
+          "actionable_path_for_individuals": {
+            "summary": "Smart contract auto-sweep execution and automated treasury integration.",
+            "paths": [
+              "Call the autoSweep() smart contract hook to redirect dormant payment buffers into yield-bearing vaults",
+              "Implement the deposit contract in agent operational treasuries to automate cash management"
+            ]
+          }
+        }
       }
     ]
   },
@@ -6241,6 +6628,49 @@
             "paths": [
               "Implement Chainlink402Receiver in smart contracts to unlock automated conditional escrow based on verifiable API query receipts",
               "Run an attestation oracle node for x402 facilitator log validation"
+            ]
+          }
+        }
+      },
+      {
+        "week": "2026-W52",
+        "date": "2026-12-22",
+        "rank": 10,
+        "score": 79,
+        "is_in_top10": true,
+        "status": "active",
+        "card_details": {
+          "core_value": "Functions and CCIP-powered oracle bridge that verifies off-chain HTTP 402 receipts and writes cryptographic execution proofs to EVM chains.",
+          "developer_code_ecosystem": {
+            "summary": "Modular Chainlink Functions template suite with ready-to-deploy multi-chain verification adapters.",
+            "metrics": {
+              "github_stars": 860,
+              "github_forks": 165,
+              "commits_30d": 24,
+              "active_contributors": 33
+            }
+          },
+          "onchain_network_dynamics": {
+            "summary": "330k+ verified payment attestations across 6 EVM networks with sub-2.5-second proof delivery latencies.",
+            "metrics": {
+              "tx_count_7d": 62000,
+              "active_addresses_7d": 4100,
+              "volume_usd_7d": 520000.0,
+              "avg_gas_usd": 0.0022
+            }
+          },
+          "value_capture_analysis": {
+            "summary": "Per-query attestation fee denominated in LINK or native gas tokens divided among node operators.",
+            "entities": [
+              "Per-call LINK oracle verification fee",
+              "Attestation node operator rewards"
+            ]
+          },
+          "actionable_path_for_individuals": {
+            "summary": "Functions consumer deployment and contract payment verification.",
+            "paths": [
+              "Deploy a FunctionsConsumer smart contract pre-configured with the x402 verification template",
+              "Trigger deterministic on-chain actions (such as minting access tokens or releasing collateral) upon verified machine payments"
             ]
           }
         }

@@ -2,50 +2,49 @@
 
 - **Project ID**: `proj-usdc-micro-router`
 - **Category**: DeFi / Liquidity Routing
-- **First Seen / Updated**: 2026-12-16 (2026-W51)
+- **First Seen / Updated**: 2026-12-22 (2026-W52)
 - **Weekly Score**: **90 / 100** (Rank #3)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-State-channel and batch-clearing router aggregate designed for sub-cent USDC settlements and ultra-low latency.
+State channel and batch-clearing router aggregating high-frequency sub-cent agent micropayments into compressed L2 rollup proofs.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: High-performance cryptographic verification library achieving sub-15ms off-chain counter-signatures.
+- **Summary**: Formally verified smart contracts with continuous fuzz testing across L2 networks.
 - **Hard Metrics**:
-  - GitHub Stars: `1290`
-  - GitHub Forks: `140`
-  - Commits (30d): `45`
-  - Active Contributors: `85`
+  - GitHub Stars: `910`
+  - GitHub Forks: `145`
+  - Commits (30d): `28`
+  - Active Contributors: `24`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Millions of off-chain agent micropayments batched into minimal on-chain zk-rollup transactions.
+- **Summary**: Compresses ~50,000 raw micro-transfers per batch with $4.2M daily aggregate clearing volume, slashing gas by 94%.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `8900000` txs
-  - 7d Active Addresses: `25000`
-  - 7d USD Volume: `$4100000.0`
-  - Avg Gas Fee: `$2e-05`
+  - 7d Transaction Volume: `350000` txs
+  - 7d Active Addresses: `18200`
+  - 7d USD Volume: `$29400000.0`
+  - Avg Gas Fee: `$0.0003`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-A 0.02% routing spread is captured across settlement batches, yielding returns for liquidity providers.
+Compression routing rake shared between state verifiers and liquidity providers.
 
 ### Key Value-Capturing Entities:
-1. Batch Sequencer
-1. Liquidity Providers
-1. ZK Prover Nodes
+1. 0.05% compression routing fee
+1. State verifier and liquidity provider yield splits
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Integrate the micro-router smart contract client or deposit liquidity into destination pools.
+Channel staking and streaming integration.
 
 ### Action Pathways:
-1. Deploy the MicroRouter smart contract client for high-frequency agent-to-API telemetry
-1. Provide USDC liquidity to single-sided settlement pools
+1. Stake USDC into routing channels to earn net-clearing yield
+1. Integrate the router SDK into client software for streaming per-token or per-inference payments

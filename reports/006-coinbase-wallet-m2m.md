@@ -2,50 +2,49 @@
 
 - **Project ID**: `proj-coinbase-wallet-m2m`
 - **Category**: Wallet / M2M Settlement
-- **First Seen / Updated**: 2026-12-16 (2026-W51)
-- **Weekly Score**: **84 / 100** (Rank #6)
+- **First Seen / Updated**: 2026-12-22 (2026-W52)
+- **Weekly Score**: **85 / 100** (Rank #6)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Hardware-secured machine-to-machine wallet infrastructure with role-based policies and spending limits for autonomous runtimes.
+Hardware enclave/MPC delegated sub-wallet infrastructure enforcing granular spend caps and policy ceilings for autonomous agents.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Robust headless SDKs supporting granular permissioning and passkey-based session verification.
+- **Summary**: Supported by the CDP team with plugins across major AI coding assistants and MCP servers.
 - **Hard Metrics**:
-  - GitHub Stars: `2890`
-  - GitHub Forks: `380`
-  - Commits (30d): `55`
-  - Active Contributors: `48`
+  - GitHub Stars: `1520`
+  - GitHub Forks: `295`
+  - Commits (30d): `46`
+  - Active Contributors: `52`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Tens of thousands of deployed smart contract wallets holding delegated agent working collateral.
+- **Summary**: Over 36,000 active delegated agent sub-wallets transacting $1.85M in average daily automated volume.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `950000` txs
-  - 7d Active Addresses: `52000`
-  - 7d USD Volume: `$18000000.0`
-  - Avg Gas Fee: `$0.0003`
+  - 7d Transaction Volume: `840000` txs
+  - 7d Active Addresses: `36000`
+  - 7d USD Volume: `$12950000.0`
+  - Avg Gas Fee: `$0.0009`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Transaction sponsorship fees and enterprise compliance tiers generate platform revenues.
+Tiered enterprise licensing, specialized RPC routing fees, and integrated paymaster liquidity spreads.
 
 ### Key Value-Capturing Entities:
-1. Coinbase Developer Platform
-1. Enterprise Clients
-1. Relayer Network
+1. Enterprise compliance licensing
+1. Paymaster liquidity spreads
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Provision machine accounts using the M2M SDK and configure policy allowances.
+MCP server workflow configuration and spending policy setup.
 
 ### Action Pathways:
-1. Provision machine accounts via @coinbase/m2m-wallet SDK using API secret keys and session policies
-1. Establish spending allowances through automated smart contract guards
+1. Integrate the Coinbase Wallet MCP server into coding workflows (Claude, Cursor, Codex)
+1. Define agent session keys using strict policy ceilings (max_amount per call) to prevent rogue agent overspending

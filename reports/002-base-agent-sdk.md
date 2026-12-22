@@ -2,50 +2,49 @@
 
 - **Project ID**: `proj-base-agent-sdk`
 - **Category**: AI Agent Infrastructure
-- **First Seen / Updated**: 2026-12-16 (2026-W51)
+- **First Seen / Updated**: 2026-12-22 (2026-W52)
 - **Weekly Score**: **93 / 100** (Rank #2)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-End-to-end framework enabling autonomous agents to deploy accounts, execute transactions, and sponsor gas on Base.
+Modular development kit extending AgentKit to equip AI agents with on-chain identities, smart accounts, DeFi trade routing, and programmatic contract deployment.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Vibrant ecosystem with turnkey adapters for LangChain, AutoGen, CrewAI, and OpenAI Assistants.
+- **Summary**: High-cadence pull request activity with specialized action providers including Uniswap v4 hooks and Aave v3 positions.
 - **Hard Metrics**:
-  - GitHub Stars: `3150`
-  - GitHub Forks: `560`
-  - Commits (30d): `65`
-  - Active Contributors: `45`
+  - GitHub Stars: `2450`
+  - GitHub Forks: `630`
+  - Commits (30d): `78`
+  - Active Contributors: `85`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Extensive smart account generation and gas-sponsored agent transactions across Base L2.
+- **Summary**: Drives over 12% of all Base ERC-4337 UserOperations with 23k+ smart accounts and 480k daily contract interactions.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `1800000` txs
-  - 7d Active Addresses: `14200`
-  - 7d USD Volume: `$2500000.0`
-  - Avg Gas Fee: `$0.0005`
+  - 7d Transaction Volume: `3360000` txs
+  - 7d Active Addresses: `23000`
+  - 7d USD Volume: `$6200000.0`
+  - Avg Gas Fee: `$0.0012`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Increases sequencer throughput on Base L2 and captures ecosystem revenue-sharing from partner routing.
+CDP paymaster sponsorship tiers, developer subscriptions, and embedded DEX swap routing split incentives.
 
 ### Key Value-Capturing Entities:
-1. Base Sequencer
-1. Paymaster Sponsors
-1. DEX Aggregators
+1. CDP paymaster sponsorship tiers
+1. Embedded DEX swap routing split incentives
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Install the SDK to create non-custodial agent wallets with spending policy guards.
+Agent setup and automated strategy execution.
 
 ### Action Pathways:
-1. Run npm install @base/agent-sdk to provision self-custodial AI wallets with policy-scoped spending limits
-1. Apply for Base Agentic Ecosystem builder grants
+1. Install via npm install @coinbase/agentkit or pip install cdp-agentkit-core
+1. Instantiate an autonomous agent with pre-funded session limits to run targeted liquidity maintenance or token arbitrage
