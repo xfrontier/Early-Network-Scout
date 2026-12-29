@@ -2,49 +2,50 @@
 
 - **Project ID**: `proj-usdc-micro-router`
 - **Category**: DeFi / Liquidity Routing
-- **First Seen / Updated**: 2026-12-22 (2026-W52)
-- **Weekly Score**: **90 / 100** (Rank #3)
+- **First Seen / Updated**: 2026-12-29 (2026-W53)
+- **Weekly Score**: **89 / 100** (Rank #3)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-State channel and batch-clearing router aggregating high-frequency sub-cent agent micropayments into compressed L2 rollup proofs.
+A specialized batching and state-channel router optimized for high-throughput, sub-cent USDC transfers on L2s.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Formally verified smart contracts with continuous fuzz testing across L2 networks.
+- **Summary**: Formally audited core contract repository integrated with ERC-4337 bundlers and paymasters.
 - **Hard Metrics**:
-  - GitHub Stars: `910`
-  - GitHub Forks: `145`
-  - Commits (30d): `28`
-  - Active Contributors: `24`
+  - GitHub Stars: `850`
+  - GitHub Forks: `140`
+  - Commits (30d): `45`
+  - Active Contributors: `22`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: Compresses ~50,000 raw micro-transfers per batch with $4.2M daily aggregate clearing volume, slashing gas by 94%.
+- **Summary**: High-throughput aggregated transfer settlement reaching peak speeds of 1,800 tx/sec across active machine endpoints.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `350000` txs
-  - 7d Active Addresses: `18200`
-  - 7d USD Volume: `$29400000.0`
-  - Avg Gas Fee: `$0.0003`
+  - 7d Transaction Volume: `2100000` txs
+  - 7d Active Addresses: `22000`
+  - 7d USD Volume: `$2125000.0`
+  - Avg Gas Fee: `$8e-05`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Compression routing rake shared between state verifiers and liquidity providers.
+0.05% compressed settlement fee on net-settlement batches, with staking yields distributed to relayer nodes.
 
 ### Key Value-Capturing Entities:
-1. 0.05% compression routing fee
-1. State verifier and liquidity provider yield splits
+1. Relayer Bond Pools
+1. USDC Micro Router DAO
+1. Bundler Operators
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Channel staking and streaming integration.
+Integrate paymasters into billing architectures or stake capital to secure relayer pools.
 
 ### Action Pathways:
-1. Stake USDC into routing channels to earn net-clearing yield
-1. Integrate the router SDK into client software for streaming per-token or per-inference payments
+1. Integrate contract paymaster endpoints into consumer-facing micro-billing SaaS apps.
+1. Stake USDC to relayer bond pools to earn aggregated settlement fees.

@@ -2,49 +2,50 @@
 
 - **Project ID**: `proj-paywall-protocol`
 - **Category**: Developer Tools / Content Monetization
-- **First Seen / Updated**: 2026-12-22 (2026-W52)
-- **Weekly Score**: **88 / 100** (Rank #4)
+- **First Seen / Updated**: 2026-12-29 (2026-W53)
+- **Weekly Score**: **87 / 100** (Rank #4)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Zero-configuration paywall middleware generating ephemeral verifiable JWTs upon on-chain micro-settlement for APIs and digital media.
+Turn-key content monetization middleware enforcing dynamic pay-per-read and pay-per-scrape access via Web3 signatures and x402 headers.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Provides official edge runtime adapters for Cloudflare Workers, Next.js Edge, and FastAPI.
+- **Summary**: Extensive developer plugins spanning Edge runtime packages, Next.js, Cloudflare Workers, and major open-source CMSs.
 - **Hard Metrics**:
-  - GitHub Stars: `740`
-  - GitHub Forks: `120`
-  - Commits (30d): `19`
-  - Active Contributors: `19`
+  - GitHub Stars: `1120`
+  - GitHub Forks: `180`
+  - Commits (30d): `38`
+  - Active Contributors: `29`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: 390+ live content publishers minting 1.25M daily access tokens at a median price of $0.02 USDC.
+- **Summary**: Over 1.6 million paid article and data feed unlocks executed in Q4 across 340+ digital publishing endpoints.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `8750000` txs
-  - 7d Active Addresses: `64000`
-  - 7d USD Volume: `$175000.0`
-  - Avg Gas Fee: `$0.0006`
+  - 7d Transaction Volume: `410000` txs
+  - 7d Active Addresses: `14500`
+  - 7d USD Volume: `$260000.0`
+  - Avg Gas Fee: `$0.0003`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Gateway take-rate on paywall unlocks combined with enterprise token staking tiers.
+A 1.5% protocol take-rate on publisher micropayment settlements distributed across dynamic revenue-split contracts.
 
 ### Key Value-Capturing Entities:
-1. 1.0% gateway unlock fee
-1. Enterprise staking fee reduction model
+1. Paywall Protocol Treasury
+1. Digital Publishers
+1. Research DAOs
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Edge proxy deployment and header-based monetization configuration.
+Monetize content pipelines at the edge and charge differentiated rates for AI crawler scrapers.
 
 ### Action Pathways:
-1. Drop the Paywall Protocol middleware onto CDN/edge proxy routes
-1. Define token or per-article price rules via standard HTTP response headers to monetize public content
+1. Deploy edge-worker paywalls via Cloudflare Workers / Vercel Edge using the npm package @paywall-protocol/edge.
+1. Configure dynamic pricing based on client user-agent for human readers versus LLM crawlers.

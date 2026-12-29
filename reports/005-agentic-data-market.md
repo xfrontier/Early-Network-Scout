@@ -2,49 +2,50 @@
 
 - **Project ID**: `proj-agentic-data-market`
 - **Category**: AI Data Marketplace
-- **First Seen / Updated**: 2026-12-22 (2026-W52)
+- **First Seen / Updated**: 2026-12-29 (2026-W53)
 - **Weekly Score**: **86 / 100** (Rank #5)
 - **Official Links**: [Official Site](#) | [GitHub Repo](#)
 
 ---
 
 ## 📌 Core Value Proposition
-Peer-to-peer data clearinghouse where AI agents buy and sell structured datasets with zero-knowledge verification of delivery.
+A decentralized registry and marketplace where autonomous agents buy and sell proprietary real-time datasets via x402 payment channels.
 
 ---
 
 ## 🛠️ 1. Developer & Code Ecosystem
-- **Summary**: Standardized schema integrations compatible with OpenBB and Ocean-style data models.
+- **Summary**: Indexed machine schema specifications allowing automated discovery and ingestion of structured agent data feeds.
 - **Hard Metrics**:
-  - GitHub Stars: `1150`
-  - GitHub Forks: `205`
-  - Commits (30d): `35`
+  - GitHub Stars: `1750`
+  - GitHub Forks: `260`
+  - Commits (30d): `52`
   - Active Contributors: `36`
 
 ---
 
 ## ⛓️ 2. On-Chain & Network Dynamics
-- **Summary**: 1,450 active publisher nodes generating 68,000 daily query transactions and ~$890k monthly sales.
+- **Summary**: 480,000+ daily queries exchanging proprietary market signals, web scrapes, and synthetic fine-tuning corpora.
 - **Hard Metrics**:
-  - 7d Transaction Volume: `476000` txs
-  - 7d Active Addresses: `1450`
-  - 7d USD Volume: `$207000.0`
-  - Avg Gas Fee: `$0.0015`
+  - 7d Transaction Volume: `3360000` txs
+  - 7d Active Addresses: `18200`
+  - 7d USD Volume: `$980000.0`
+  - Avg Gas Fee: `$0.0002`
 
 ---
 
 ## 💰 3. Value Capture Analysis
-Transaction rake on settled queries backed by publisher slashing mechanisms for bad data.
+0.5% marketplace exchange fee along with mandatory registry slashable stakes required to publish public data feeds.
 
 ### Key Value-Capturing Entities:
-1. 1.5% transaction rake on settled data queries
-1. Data provider stake slashing pool
+1. Data Providers
+1. Registry Slash Vault
+1. Data Market DAO
 
 ---
 
 ## 🎯 4. Actionable Path for Individuals
-Feed packaging and marketplace listing.
+Expose specialized data endpoints or query machine intelligence datasets inside autonomous workflows.
 
 ### Action Pathways:
-1. Package real-time API or scraping feeds as x402-compliant endpoints
-1. List the endpoints on the on-chain Bazaar directory to monetize machine requests
+1. Publish private vector stores or specialized REST scrapers to the registry to generate passive machine yield.
+1. Consume API feeds directly inside LangChain/Autogen setups using pre-configured endpoints.
